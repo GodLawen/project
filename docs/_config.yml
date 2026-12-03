@@ -1,0 +1,6 @@
+title: GodLawen Bot
+lang: ru
+exclude:
+  - hld.png
+  - hld.puml
+  - docs
